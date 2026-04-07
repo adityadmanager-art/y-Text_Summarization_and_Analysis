@@ -1,4 +1,17 @@
-# LLM GPT Creator
+# LLM GPT Creator — Text Summarization and Analysis
+
+## 📁 Documentation
+
+| File | Description |
+|---|---|
+| [docs/README.md](./docs/README.md) | Project overview, features, and quick start |
+| [docs/profile.md](./docs/profile.md) | Developer profile, skills, and background |
+| [docs/setup.md](./docs/setup.md) | Full setup and installation guide |
+| [docs/contribution.md](./docs/contribution.md) | How to contribute to this project |
+| [docs/contact.md](./docs/contact.md) | Contact information and links |
+| [docs/overview_story.md](./docs/overview_story.md) | Conversational story: motivation and goals |
+
+---
 
 LLM GPT Creator is a web application that leverages the power of OpenAI's GPT models to generate responses based on user input. It provides an interactive interface for users to input text, generate responses, and collect feedback on the generated content.
 
